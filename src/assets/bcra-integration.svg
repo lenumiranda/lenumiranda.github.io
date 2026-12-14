@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0v34" stroke="#86d0cc" stroke-opacity=".12"/></pattern><radialGradient id="bg"><stop stop-color="#24474d"/><stop offset="1" stop-color="#122a35"/></radialGradient><g id="node"><rect x="-34" y="-22" width="68" height="44" rx="8" fill="#163842" stroke="#a5e4d6" stroke-width="2"/><path d="M-18 7h36M-17-4h34l-17-8-17 8zm5 2v8M0-2v8m12-8v8" stroke="#a5e4d6" stroke-width="2" stroke-linecap="round"/></g></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#grid)"/>
+  <path d="M600 339 210 149m390 190L210 244m390 95H210m390 0-390 95m390-95L210 529m390-190 390-190m-390 190 390-95m-390 95h390m-390 0 390 95m-390-95 390 190" stroke="#9cddd4" stroke-opacity=".62" stroke-width="2" stroke-dasharray="4 9"/>
+  <g><use href="#node" x="210" y="149"/><use href="#node" x="210" y="244"/><use href="#node" x="210" y="339"/><use href="#node" x="210" y="434"/><use href="#node" x="210" y="529"/><use href="#node" x="990" y="149"/><use href="#node" x="990" y="244"/><use href="#node" x="990" y="339"/><use href="#node" x="990" y="434"/><use href="#node" x="990" y="529"/></g>
+  <rect x="475" y="263" width="250" height="152" rx="18" fill="#bceadd" stroke="#daf6ee" stroke-width="3"/>
+  <text x="600" y="355" text-anchor="middle" fill="#153943" font-family="Georgia, serif" font-size="49" letter-spacing="-2">BCRA</text>
+</svg>

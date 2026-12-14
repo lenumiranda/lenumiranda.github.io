@@ -1,8 +1,0 @@
----
-import View from "@/views/NoteDetail.astro"
-import { notePaths } from "@/lib/content"
-
-export const getStaticPaths = () => notePaths("en")
----
-
-<View lang="en" {...Astro.props} />

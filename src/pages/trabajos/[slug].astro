@@ -1,8 +1,0 @@
----
-import View from "@/views/WorkDetail.astro"
-import { workPaths } from "@/lib/content"
-
-export const getStaticPaths = () => workPaths("es")
----
-
-<View lang="es" {...Astro.props} />

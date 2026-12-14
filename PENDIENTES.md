@@ -1,83 +1,57 @@
 # PENDIENTES
 
-Lo que falta completar, en orden de impacto. Nada de esto se ve en el sitio:
-lo que no estaba en los datos quedó afuera.
+Lo que falta, en orden de impacto. Nada de esto se ve en el sitio.
 
-## 1. Tablero (trabajo 01): "Qué aprendí"
+## 1. Pasar el repo a la cuenta `lenumiranda` (lo hace Elena)
 
-- [COMPLETAR] Es la única sección del caso que falta. No la escribí porque es
-  opinión tuya. Va al final de `src/content/work/es/tablero.md` y
-  `src/content/work/en/tablero.md`, como `## Qué aprendí` / `## What I learned`.
-- [REVISAR] Reescribí el caso con lo que dice el README del repo
-  `pm-dashboard-public`. Ojo: tu bajada original decía "métricas de valor
-  ganado (EVM)", pero la herramienta no calcula EVM (mide tiempo transcurrido,
-  consumo de horas, avance manual y desvío de plazo). Lo saqué del sitio.
-  Revisalo también en tu CV.
-- [DECIDIR] La demo es una copia alojada en este sitio
-  (`public/demos/automation-pm-dashboard/`). Si actualizás el repo original,
-  hay que volver a copiar `index.html`, `config.js` y `data/projects.js`.
+- [HACER] Crear el repo vacío `lenumiranda.github.io` en
+  https://github.com/new (público, sin README ni licencia).
+- [HACER] Avisar en la sesión de Claude para que suba el código ahí.
+- [HACER] En el repo viejo `elenano96/elenano96.github.io`: Settings → Pages
+  → borrar el custom domain. Un dominio solo puede estar en un repo.
+- [HACER] En el repo nuevo: Settings → Pages → Source "GitHub Actions";
+  Custom domain `elenamiranda.com.ar`; esperar el check verde; Enforce HTTPS.
+- [HACER] Cloudflare → DNS: el CNAME `www` pasa de `elenano96.github.io` a
+  `lenumiranda.github.io` (sigue en "DNS only").
+- [HACER] Cuando el sitio ande desde el repo nuevo: archivar o borrar el repo
+  viejo.
+- Efecto a saber: con un repo `lenumiranda.github.io` con dominio propio, los
+  otros sitios publicados de la cuenta (por ejemplo `pm-dashboard-public`)
+  pasan a verse en `elenamiranda.com.ar/pm-dashboard-public/`. GitHub
+  redirige las direcciones viejas solo.
 
-## 2. Cuenta de GitHub
+## 2. Email de contacto
 
-- [DECIDIR] Mientras uses la cuenta temporal `elenano96`, el sitio no muestra
-  links a GitHub (perfil ni código). Para mostrarlos, completá `github` y
-  `repo` en `src/consts.ts`.
-- [DECIDIR] Cuando recuperes `lenumiranda`: podés transferir el repo; con el
-  dominio propio la URL no cambia. Después de transferir, volvé a cargar el
-  dominio en Settings → Pages.
-- El trabajo 01 sí linkea al repo público `lenumiranda/pm-dashboard-public`.
-  Si la cuenta vieja fue hackeada (no solo perdiste el acceso), sacá ese
-  `link` hasta recuperarla.
+- [HACER] Crear `src/contacto.txt` con el email en una sola línea. Mientras
+  falte, "Escribime" y los links de servicios llevan a LinkedIn.
 
-## 3. Datos personales
+## 3. Revisar contenido
 
-- Nombre: pasó a "Elena Miranda" en todo el sitio (`src/consts.ts`).
-- El bloque Rol / Ubicación / Estado del inicio ya no existe: lo reemplaza la
-  línea "Buenos Aires · LinkedIn · Email".
-- [CONFIRMAR] El email queda visible en "Sobre mí". Para sacarlo, borrá esa
-  línea de `contacts` en `src/views/About.astro`.
+- [REVISAR] Inglés: el sitio dice B1; el CV anterior decía A2.
+- [REVISAR] Cifras: "10+ bancos" y "5 cuentas corporativas". Que coincidan
+  con el CV y que puedas sostenerlas en una entrevista.
+- [REVISAR] Confidencialidad: con nombres reales (Accusys, ENTA TGA, Domo
+  Solutions, AstraZeneca, BCRA, Toltech, Mobomo, OSDE, NoxsLabs), revisá que
+  ningún contrato o acuerdo de confidencialidad lo impida.
+- [REVISAR] Capturas de Toltech (intranet) y Abrapampa: el sitio dice que se
+  ocultaron datos personales; confirmalo con zoom.
+- [REVISAR] Tablero: "reemplazó planillas manuales para cinco cuentas". Y
+  corregir "EVM" en tu CV: la herramienta no calcula valor ganado.
+- [REVISAR] Apacheta: el link a la maqueta cambió a
+  `claude.ai/artifact/9kSQgTw2kYC5SYNhYxG29e`. Confirmá que es la versión
+  pública correcta y que NoxsLabs está de acuerdo en aparecer.
+- [REVISAR] Títulos y descripciones para Google (`META` en `src/copy.js`), en
+  los tres idiomas. Los escribí con frases de la v2.
+- [REVISAR] Portugués: que lo lea alguien con portugués nativo si podés.
+- [DECIDIR] El proyecto "Consultor de stacks" del sitio anterior no está en
+  la v2. Queda afuera salvo que lo quieras volver a sumar.
 
-## 4. Proyecto 03 (Apacheta)
+## 4. Después de publicar
 
-- Alexa aparece solo como comparación para imaginar la idea, y la página
-  linkea a la presentación.
-- [DECIDIR] La presentación es pública con el link e incluye datos personales
-  (familiares docentes, piloto en sus escuelas). Revisá que estés cómoda con
-  eso, ahora que se puede llegar a ella desde el sitio.
-- Estado "En investigación" (`research`): pasalo a `building` cuando arranque
-  la fase 0.
-
-## 5. Proyecto 02 (Consultor de stacks)
-
-- [COMPLETAR] Stack (hoy figura "Sin definir") y link cuando haya versión.
-
-## 6. Sobre mí
-
-- Armada con tu CV, sin nombres de empresas, clientes ni del regulador, y sin
-  teléfono ni barrio. Texto en `src/content/pages/es/sobre-mi.md` y
-  `src/content/pages/en/sobre-mi.md`.
-- [REVISAR] Puse "cinco cuentas corporativas" y "más de diez bancos", que
-  salen del CV. Sacalos si preferís no dar cifras.
-- [DECIDIR] El CV dice "Inglés A2". No lo puse en el sitio.
-- Foto: `src/assets/photos/elena-miranda.webp` (recortada arriba). Para
-  cambiarla, reemplazá ese archivo con el mismo nombre.
-
-## 7. Contenido v2 (rama `contenido-v2`): revisar
-
-- [REVISAR] Apacheta: saqué cuatro frases tipo slogan ("se construye igual, de
-  a poco y a la vista", "extiende su presencia…", la viñeta "Supervisado" y "el
-  dispositivo es la parte fácil") y el paso "Busca y piensa" quedó "Busca".
-- [REVISAR] Sobre mí: saqué "articulando negocio y tecnología" y "con foco en
-  calidad y métricas"; el sector RPA quedó "industria y consumo masivo".
-- [REVISAR] Descripciones para buscadores (`site.description`,
-  `about.description`, `work.description`): armadas con la bajada del hero.
-- [REVISAR] Las capturas de Toltech intranet y Abrapampa muestran, en letra
-  muy chica, teléfono, email y dirección de los clientes.
-- [REVISAR] La captura del curso inicial muestra la marca de una prepaga real;
-  la página aclara que fue un ejercicio de curso.
-
-## 8. Notas
-
-- [COMPLETAR] Primera nota. Plantilla: `src/content/notes/es/plantilla.md`.
-  Mientras no haya ninguna publicada, la sección Notas no aparece en el sitio;
-  al publicar la primera (sin `draft: true`) aparece sola.
+- [HACER] Google Search Console: agregar `elenamiranda.com.ar` (verificación
+  por DNS en Cloudflare) y enviar `https://elenamiranda.com.ar/sitemap.xml`.
+- [HACER] Verificar el dominio en GitHub (Settings del perfil → Pages → Add
+  a domain → registro TXT en Cloudflare). Evita que otra cuenta lo tome.
+- [HACER] Verificación en dos pasos en GitHub, Cloudflare y Gmail.
+- [HACER] Probar cómo se ve el link al compartirlo (LinkedIn Post
+  Inspector: https://www.linkedin.com/post-inspector/).

@@ -1,20 +1,32 @@
-# web-personal
+# elenamiranda.com.ar
 
-Sitio personal bilingüe (ES / EN) de elena miranda. Astro + CSS nativo, publicado en GitHub Pages.
+Portfolio de Elena Miranda en español, inglés y portugués.
 
-## Uso
+HTML, CSS y JavaScript sin dependencias. `build.mjs` genera una página por
+idioma en `dist/`, más sitemap, robots y 404.
+
+## Ver en tu computadora
+
+Necesitás Node 20 o más y Python (para el servidor local).
 
 ```bash
-bun install
-bun run dev      # http://localhost:4321
-bun run build    # compila a dist/
-bun run preview  # sirve dist/
+node build.mjs
+python3 -m http.server 8000 -d dist
 ```
 
-Sin Bun: `npm install`, `npm run dev`, `npm run build`.
+Abrí http://localhost:8000. En Windows, el segundo comando es
+`py -m http.server 8000 -d dist`.
 
-Reglas de diseño y contenido: [CLAUDE.md](CLAUDE.md). Decisiones tomadas: [DECISIONES.md](DECISIONES.md). Lo que falta completar: [PENDIENTES.md](PENDIENTES.md).
+## Publicar
 
-## Crédito
+`git push` a `main`. El workflow `.github/workflows/deploy.yml` corre
+`node build.mjs` y publica `dist/` en GitHub Pages.
 
-Construido sobre la plantilla [astro-erudite](https://github.com/jktrn/astro-erudite) de enscribe (licencia MIT, ver [LICENSE](LICENSE)).
+## Dónde cambiar cosas
+
+- Textos del inicio y casos: `src/copy.js`.
+- Trayectoria y Apacheta: `src/subpages.js`.
+- Diseño: `src/style.css` y `src/subpage.css`.
+- Imágenes: `src/assets/`.
+
+Más detalle en `CLAUDE.md`.
