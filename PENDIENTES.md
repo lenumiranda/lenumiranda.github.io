@@ -4,13 +4,10 @@ Lo que falta, en orden de impacto. Nada de esto se ve en el sitio.
 
 ## 1. Pasar el repo a la cuenta `lenumiranda` (lo hace Elena)
 
-- [HACER] Crear el repo vacío `lenumiranda.github.io` en
-  https://github.com/new (público, sin README ni licencia).
-- [HACER] Avisar en la sesión de Claude para que suba el código ahí.
-- [HACER] En el repo viejo `elenano96/elenano96.github.io`: Settings → Pages
-  → borrar el custom domain. Un dominio solo puede estar en un repo.
-- [HACER] En el repo nuevo: Settings → Pages → Source "GitHub Actions";
-  Custom domain `elenamiranda.com.ar`; esperar el check verde; Enforce HTTPS.
+- Hecho: repo creado, código subido, dominio quitado del repo viejo y
+  cargado en el nuevo. El sitio se publica desde `lenumiranda`.
+- [HACER] En el repo nuevo: Settings → Pages → cuando el chequeo de DNS esté
+  en verde, activar Enforce HTTPS.
 - [HACER] Cloudflare → DNS: el CNAME `www` pasa de `elenano96.github.io` a
   `lenumiranda.github.io` (sigue en "DNS only").
 - [HACER] Cuando el sitio ande desde el repo nuevo: archivar o borrar el repo
@@ -22,8 +19,7 @@ Lo que falta, en orden de impacto. Nada de esto se ve en el sitio.
 
 ## 2. Email de contacto
 
-- [HACER] Crear `src/contacto.txt` con el email en una sola línea. Mientras
-  falte, "Escribime" y los links de servicios llevan a LinkedIn.
+- Hecho: `src/contacto.txt` cargado; los botones de contacto abren el mail.
 
 ## 3. Revisar contenido
 
