@@ -41,3 +41,6 @@ la v2; ya no aplican.
 - El repo pasa de la cuenta temporal `elenano96` a `lenumiranda`, con nombre
   `lenumiranda.github.io`. Con el dominio propio, la dirección pública no
   cambia.
+- Mobile, inicio: menú alineado a la izquierda, bajada en una línea, espacio
+  visible entre "Hacer" y "que", texto del intro sin cursiva (se leía como
+  un bloque). Desktop sin cambios salvo el espacio entre palabras del título.

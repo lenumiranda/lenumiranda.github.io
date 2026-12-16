@@ -44,3 +44,19 @@ dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);paddin
 .languages a[aria-current=page]{background:var(--ink);color:var(--bg)}
 .languages a:not([aria-current]):hover{background:var(--counter)}
 .languages a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Ajustes del inicio en mobile (dic 2026) */
+.intro h1 span{word-spacing:.14em}
+.introp p{text-wrap:pretty}
+.intro>.eyebrow{text-wrap:balance}
+@media(max-width:650px){
+ .header nav{justify-content:flex-start;gap:28px}
+ .intro{padding:28px 0 24px}
+ .intro>.eyebrow{font-size:.74rem;letter-spacing:.03em}
+ .intro h1{line-height:.9}
+ .intro h1 em{margin-left:12vw}
+ .hero-grid{gap:18px}
+ .introp .intro-lead{font-size:1.06rem;line-height:1.45;margin-bottom:10px}
+ .introp .intro-body{font-size:1rem;line-height:1.55}
+ .introp .intro-body em{font-style:normal}
+}
